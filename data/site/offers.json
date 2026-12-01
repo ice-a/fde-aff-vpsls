@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T01:53:31.925Z",
-  "total": 117,
+  "generatedAt": "2026-12-01T09:21:39.403Z",
+  "total": 113,
   "offers": [
     {
       "id": "of_000",
@@ -469,6 +469,84 @@
       "featured": false,
       "source": "seed",
       "perYear": 634.8,
+      "hasAff": false
+    },
+    {
+      "id": "of_018",
+      "providerSlug": "ovhcloud",
+      "title": "VPS · Starter",
+      "cpu": 1,
+      "ram": 2,
+      "disk": 20,
+      "diskType": "SSD",
+      "bandwidth": 250,
+      "traffic": "不限量",
+      "regions": [
+        "EU"
+      ],
+      "price": 3.5,
+      "cycle": "monthly",
+      "perMonth": 3.5,
+      "os": "linux",
+      "tags": [
+        "防DDoS"
+      ],
+      "url": "https://www.ovhcloud.com",
+      "featured": false,
+      "source": "seed",
+      "perYear": 42,
+      "hasAff": false
+    },
+    {
+      "id": "of_019",
+      "providerSlug": "ovhcloud",
+      "title": "VPS · Value",
+      "cpu": 2,
+      "ram": 4,
+      "disk": 40,
+      "diskType": "SSD",
+      "bandwidth": 500,
+      "traffic": "不限量",
+      "regions": [
+        "EU"
+      ],
+      "price": 6.5,
+      "cycle": "monthly",
+      "perMonth": 6.5,
+      "os": "linux",
+      "tags": [
+        "防DDoS"
+      ],
+      "url": "https://www.ovhcloud.com",
+      "featured": false,
+      "source": "seed",
+      "perYear": 78,
+      "hasAff": false
+    },
+    {
+      "id": "of_020",
+      "providerSlug": "ovhcloud",
+      "title": "VPS · Essential",
+      "cpu": 4,
+      "ram": 8,
+      "disk": 80,
+      "diskType": "SSD",
+      "bandwidth": 1000,
+      "traffic": "不限量",
+      "regions": [
+        "US-EAST"
+      ],
+      "price": 12.5,
+      "cycle": "monthly",
+      "perMonth": 12.5,
+      "os": "linux",
+      "tags": [
+        "防DDoS"
+      ],
+      "url": "https://www.ovhcloud.com",
+      "featured": false,
+      "source": "seed",
+      "perYear": 150,
       "hasAff": false
     },
     {
@@ -992,6 +1070,84 @@
       "hasAff": true
     },
     {
+      "id": "of_045",
+      "providerSlug": "bytevirt",
+      "title": "香港 CN2 · 年付",
+      "cpu": 1,
+      "ram": 0.5,
+      "disk": 5,
+      "diskType": "NVMe",
+      "bandwidth": 1000,
+      "traffic": "500GB/月",
+      "regions": [
+        "ASIA"
+      ],
+      "price": 12,
+      "cycle": "yearly",
+      "perMonth": 1,
+      "os": "linux",
+      "tags": [
+        "超低价"
+      ],
+      "url": "https://bytevirt.com",
+      "featured": false,
+      "source": "seed",
+      "perYear": 12,
+      "hasAff": false
+    },
+    {
+      "id": "of_046",
+      "providerSlug": "bytevirt",
+      "title": "日本软银 · 年付",
+      "cpu": 1,
+      "ram": 1,
+      "disk": 10,
+      "diskType": "NVMe",
+      "bandwidth": 1000,
+      "traffic": "1TB/月",
+      "regions": [
+        "ASIA"
+      ],
+      "price": 18,
+      "cycle": "yearly",
+      "perMonth": 1.5,
+      "os": "linux",
+      "tags": [
+        "超低价"
+      ],
+      "url": "https://bytevirt.com",
+      "featured": false,
+      "source": "seed",
+      "perYear": 18,
+      "hasAff": false
+    },
+    {
+      "id": "of_047",
+      "providerSlug": "bytevirt",
+      "title": "洛杉矶 CN2 · 年付",
+      "cpu": 2,
+      "ram": 2,
+      "disk": 20,
+      "diskType": "NVMe",
+      "bandwidth": 1000,
+      "traffic": "1.5TB/月",
+      "regions": [
+        "US-WEST"
+      ],
+      "price": 24,
+      "cycle": "yearly",
+      "perMonth": 2,
+      "os": "linux",
+      "tags": [
+        "超低价"
+      ],
+      "url": "https://bytevirt.com",
+      "featured": false,
+      "source": "seed",
+      "perYear": 24,
+      "hasAff": false
+    },
+    {
       "id": "of_048",
       "providerSlug": "wapac",
       "title": "台湾入门 · 年付",
@@ -1197,6 +1353,32 @@
       "featured": false,
       "source": "seed",
       "perYear": 840,
+      "hasAff": false
+    },
+    {
+      "id": "of_059",
+      "providerSlug": "ovhcloud",
+      "title": "Windows VPS · Value",
+      "cpu": 2,
+      "ram": 4,
+      "disk": 60,
+      "diskType": "SSD",
+      "bandwidth": 500,
+      "traffic": "不限量",
+      "regions": [
+        "EU"
+      ],
+      "price": 15,
+      "cycle": "monthly",
+      "perMonth": 15,
+      "os": "windows",
+      "tags": [
+        "Windows"
+      ],
+      "url": "https://www.ovhcloud.com",
+      "featured": false,
+      "source": "seed",
+      "perYear": 180,
       "hasAff": false
     },
     {
@@ -2483,106 +2665,6 @@
       "source": "official"
     },
     {
-      "id": "of_ovhcloud_000",
-      "providerSlug": "ovhcloud",
-      "title": "VPS-1",
-      "cpu": 1,
-      "ram": 1,
-      "disk": 20,
-      "diskType": "SSD",
-      "bandwidth": 1000,
-      "traffic": "—",
-      "regions": [
-        "EU"
-      ],
-      "price": 4.54,
-      "cycle": "monthly",
-      "perMonth": 4.54,
-      "perYear": 54.48,
-      "hasAff": false,
-      "os": "linux",
-      "tags": [
-        "官方实时"
-      ],
-      "url": "https://www.ovhcloud.com/en/vps/",
-      "source": "official"
-    },
-    {
-      "id": "of_ovhcloud_001",
-      "providerSlug": "ovhcloud",
-      "title": "VPS-2",
-      "cpu": 1,
-      "ram": 1,
-      "disk": 20,
-      "diskType": "SSD",
-      "bandwidth": 1000,
-      "traffic": "—",
-      "regions": [
-        "EU"
-      ],
-      "price": 8.5,
-      "cycle": "monthly",
-      "perMonth": 8.5,
-      "perYear": 102,
-      "hasAff": false,
-      "os": "linux",
-      "tags": [
-        "官方实时"
-      ],
-      "url": "https://www.ovhcloud.com/en/vps/",
-      "source": "official"
-    },
-    {
-      "id": "of_ovhcloud_002",
-      "providerSlug": "ovhcloud",
-      "title": "VPS-3",
-      "cpu": 1,
-      "ram": 1,
-      "disk": 20,
-      "diskType": "SSD",
-      "bandwidth": 1000,
-      "traffic": "—",
-      "regions": [
-        "EU"
-      ],
-      "price": 12.32,
-      "cycle": "monthly",
-      "perMonth": 12.32,
-      "perYear": 147.84,
-      "hasAff": false,
-      "os": "linux",
-      "tags": [
-        "官方实时"
-      ],
-      "url": "https://www.ovhcloud.com/en/vps/",
-      "source": "official"
-    },
-    {
-      "id": "of_ovhcloud_003",
-      "providerSlug": "ovhcloud",
-      "title": "VPS-4",
-      "cpu": 1,
-      "ram": 1,
-      "disk": 20,
-      "diskType": "SSD",
-      "bandwidth": 1000,
-      "traffic": "—",
-      "regions": [
-        "EU"
-      ],
-      "price": 23.37,
-      "cycle": "monthly",
-      "perMonth": 23.37,
-      "perYear": 280.44,
-      "hasAff": false,
-      "os": "linux",
-      "tags": [
-        "官方实时"
-      ],
-      "url": "https://www.ovhcloud.com/en/vps/",
-      "source": "official"
-    },
-    {
       "id": "of_dedione_000",
       "providerSlug": "dedione",
       "title": "20260520-LAX.VPS.INTL.1C1G20G-Special-12.99",
@@ -2805,182 +2887,6 @@
         "官方实时"
       ],
       "url": "https://dedione.com/store/",
-      "source": "official"
-    },
-    {
-      "id": "of_bytevirt_000",
-      "providerSlug": "bytevirt",
-      "title": "VPS-512-KVM-CN2 GIA LA",
-      "cpu": 1,
-      "ram": 1,
-      "disk": 15,
-      "diskType": "SSD",
-      "bandwidth": 1000,
-      "traffic": "—",
-      "regions": [
-        "US-WEST"
-      ],
-      "price": 66,
-      "cycle": "yearly",
-      "perMonth": 5.5,
-      "perYear": 66,
-      "hasAff": false,
-      "os": "linux",
-      "tags": [
-        "官方实时"
-      ],
-      "url": "https://bytevirt.com/store/",
-      "source": "official"
-    },
-    {
-      "id": "of_bytevirt_001",
-      "providerSlug": "bytevirt",
-      "title": "VPS-1024-KVM-CN2 GIA LA",
-      "cpu": 1,
-      "ram": 1,
-      "disk": 20,
-      "diskType": "SSD",
-      "bandwidth": 1000,
-      "traffic": "—",
-      "regions": [
-        "US-WEST"
-      ],
-      "price": 12,
-      "cycle": "monthly",
-      "perMonth": 12,
-      "perYear": 144,
-      "hasAff": false,
-      "os": "linux",
-      "tags": [
-        "官方实时"
-      ],
-      "url": "https://bytevirt.com/store/",
-      "source": "official"
-    },
-    {
-      "id": "of_bytevirt_002",
-      "providerSlug": "bytevirt",
-      "title": "VPS-2048-KVM-CN2 GIA-LA",
-      "cpu": 1,
-      "ram": 2,
-      "disk": 40,
-      "diskType": "SSD",
-      "bandwidth": 1000,
-      "traffic": "—",
-      "regions": [
-        "US-WEST"
-      ],
-      "price": 24,
-      "cycle": "monthly",
-      "perMonth": 24,
-      "perYear": 288,
-      "hasAff": false,
-      "os": "linux",
-      "tags": [
-        "官方实时"
-      ],
-      "url": "https://bytevirt.com/store/",
-      "source": "official"
-    },
-    {
-      "id": "of_bytevirt_003",
-      "providerSlug": "bytevirt",
-      "title": "VPS-3072-KVM-CN2 GIA-LA",
-      "cpu": 1,
-      "ram": 3,
-      "disk": 60,
-      "diskType": "SSD",
-      "bandwidth": 1000,
-      "traffic": "—",
-      "regions": [
-        "US-WEST"
-      ],
-      "price": 36.3,
-      "cycle": "monthly",
-      "perMonth": 36.3,
-      "perYear": 435.6,
-      "hasAff": false,
-      "os": "linux",
-      "tags": [
-        "官方实时"
-      ],
-      "url": "https://bytevirt.com/store/",
-      "source": "official"
-    },
-    {
-      "id": "of_bytevirt_004",
-      "providerSlug": "bytevirt",
-      "title": "VPS-4096-KVM-CN2 GIA-LA",
-      "cpu": 1,
-      "ram": 4,
-      "disk": 100,
-      "diskType": "SSD",
-      "bandwidth": 1000,
-      "traffic": "—",
-      "regions": [
-        "US-WEST"
-      ],
-      "price": 48.4,
-      "cycle": "monthly",
-      "perMonth": 48.4,
-      "perYear": 580.8,
-      "hasAff": false,
-      "os": "linux",
-      "tags": [
-        "官方实时"
-      ],
-      "url": "https://bytevirt.com/store/",
-      "source": "official"
-    },
-    {
-      "id": "of_bytevirt_005",
-      "providerSlug": "bytevirt",
-      "title": "VPS-4C8G100G1T-KVM-CN2 GIA-LA",
-      "cpu": 1,
-      "ram": 8,
-      "disk": 100,
-      "diskType": "SSD",
-      "bandwidth": 1000,
-      "traffic": "—",
-      "regions": [
-        "US-WEST"
-      ],
-      "price": 27.5,
-      "cycle": "monthly",
-      "perMonth": 27.5,
-      "perYear": 330,
-      "hasAff": false,
-      "os": "linux",
-      "tags": [
-        "官方实时"
-      ],
-      "url": "https://bytevirt.com/store/",
-      "source": "official"
-    },
-    {
-      "id": "of_bytevirt_006",
-      "providerSlug": "bytevirt",
-      "title": "VPS-8C16G100G10T-KVM-CN2 GIA-LA",
-      "cpu": 1,
-      "ram": 16,
-      "disk": 100,
-      "diskType": "SSD",
-      "bandwidth": 1000,
-      "traffic": "—",
-      "regions": [
-        "US-WEST",
-        "RU"
-      ],
-      "price": 242,
-      "cycle": "monthly",
-      "perMonth": 242,
-      "perYear": 2904,
-      "hasAff": false,
-      "os": "linux",
-      "tags": [
-        "官方实时"
-      ],
-      "url": "https://bytevirt.com/store/",
       "source": "official"
     }
   ]
