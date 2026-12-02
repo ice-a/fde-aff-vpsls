@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-01T09:21:39.403Z",
+  "generatedAt": "2026-12-02T16:01:27.709Z",
   "stats": {
     "offerCount": 113,
     "providerCount": 17,
     "regionCount": 5,
-    "updatedAt": "2026-12-01T09:21:37.464Z",
+    "updatedAt": "2026-12-02T16:01:25.843Z",
     "upCount": 17,
     "downCount": 0
   },
@@ -548,8 +548,8 @@
       "tagline": "法国大厂防 DDoS 出名",
       "availability": "up",
       "offerCount": 4,
-      "cheapestPerMonth": 3.5,
-      "cheapestPerYear": 42,
+      "cheapestPerMonth": 4.54,
+      "cheapestPerYear": 54.48,
       "hasAff": false,
       "regions": [
         "EU",
@@ -640,24 +640,26 @@
     }
   ],
   "lastRun": {
-    "startedAt": "2026-12-01T09:21:35.514Z",
-    "finishedAt": "2026-12-01T09:21:37.464Z",
+    "startedAt": "2026-12-02T16:01:23.196Z",
+    "finishedAt": "2026-12-02T16:01:25.843Z",
     "total": 17,
     "up": 17,
     "down": 0,
     "unknown": 0,
-    "durationMs": 1950
+    "durationMs": 2647
   },
   "official": {
-    "updatedAt": "2026-12-01T09:21:39.403Z",
+    "updatedAt": "2026-12-02T16:01:27.708Z",
     "slugs": [
       "bandwagon",
+      "ovhcloud",
       "dedione"
     ],
     "counts": {
       "bandwagon": 51,
+      "ovhcloud": 4,
       "dedione": 9
     },
-    "offerCount": 60
+    "offerCount": 64
   }
 }
