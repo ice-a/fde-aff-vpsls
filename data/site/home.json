@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-03T20:31:11.538Z",
+  "generatedAt": "2026-12-05T02:23:28.636Z",
   "stats": {
     "offerCount": 113,
     "providerCount": 17,
     "regionCount": 5,
-    "updatedAt": "2026-12-03T20:31:09.340Z",
+    "updatedAt": "2026-12-05T02:23:26.541Z",
     "upCount": 17,
     "downCount": 0
   },
@@ -640,16 +640,16 @@
     }
   ],
   "lastRun": {
-    "startedAt": "2026-12-03T20:31:06.489Z",
-    "finishedAt": "2026-12-03T20:31:09.340Z",
+    "startedAt": "2026-12-05T02:23:24.010Z",
+    "finishedAt": "2026-12-05T02:23:26.541Z",
     "total": 17,
     "up": 17,
     "down": 0,
     "unknown": 0,
-    "durationMs": 2851
+    "durationMs": 2531
   },
   "official": {
-    "updatedAt": "2026-12-03T20:31:11.537Z",
+    "updatedAt": "2026-12-05T02:23:28.636Z",
     "slugs": [
       "bandwagon",
       "ovhcloud",

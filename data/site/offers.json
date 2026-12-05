@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T20:31:11.538Z",
+  "generatedAt": "2026-12-05T02:23:28.636Z",
   "total": 113,
   "offers": [
     {
@@ -2663,6 +2663,56 @@
     {
       "id": "of_dedione_000",
       "providerSlug": "dedione",
+      "title": "20260606-LAX.VPS.CMIN2.1C1G10G-Special-19.99",
+      "cpu": 1,
+      "ram": 1,
+      "disk": 10,
+      "diskType": "SSD",
+      "bandwidth": 1000,
+      "traffic": "—",
+      "regions": [
+        "US-WEST"
+      ],
+      "price": 19.99,
+      "cycle": "yearly",
+      "perMonth": 1.67,
+      "perYear": 19.99,
+      "hasAff": false,
+      "os": "linux",
+      "tags": [
+        "官方实时"
+      ],
+      "url": "https://dedione.com/store/",
+      "source": "official"
+    },
+    {
+      "id": "of_dedione_001",
+      "providerSlug": "dedione",
+      "title": "20261204-LAX.VPS.CMIN2.1C2G10G-Special-39.99",
+      "cpu": 1,
+      "ram": 2,
+      "disk": 10,
+      "diskType": "SSD",
+      "bandwidth": 1000,
+      "traffic": "—",
+      "regions": [
+        "US-WEST"
+      ],
+      "price": 39.99,
+      "cycle": "yearly",
+      "perMonth": 3.33,
+      "perYear": 39.99,
+      "hasAff": false,
+      "os": "linux",
+      "tags": [
+        "官方实时"
+      ],
+      "url": "https://dedione.com/store/",
+      "source": "official"
+    },
+    {
+      "id": "of_dedione_002",
+      "providerSlug": "dedione",
       "title": "20260520-LAX.VPS.INTL.1C1G20G-Special-12.99",
       "cpu": 1,
       "ram": 1,
@@ -2686,7 +2736,7 @@
       "source": "official"
     },
     {
-      "id": "of_dedione_001",
+      "id": "of_dedione_003",
       "providerSlug": "dedione",
       "title": "20260520-LAX.VPS.CN.1C1G20G-Special-12.99",
       "cpu": 1,
@@ -2711,7 +2761,7 @@
       "source": "official"
     },
     {
-      "id": "of_dedione_002",
+      "id": "of_dedione_004",
       "providerSlug": "dedione",
       "title": "20260520-LAX.VPS.CN.2C2G40G-Special-25.99",
       "cpu": 1,
@@ -2736,32 +2786,7 @@
       "source": "official"
     },
     {
-      "id": "of_dedione_003",
-      "providerSlug": "dedione",
-      "title": "20260606-LAX.VPS.CMIN2.1C1G10G-Special-19.99",
-      "cpu": 1,
-      "ram": 1,
-      "disk": 10,
-      "diskType": "SSD",
-      "bandwidth": 1000,
-      "traffic": "—",
-      "regions": [
-        "US-WEST"
-      ],
-      "price": 19.99,
-      "cycle": "yearly",
-      "perMonth": 1.67,
-      "perYear": 19.99,
-      "hasAff": false,
-      "os": "linux",
-      "tags": [
-        "官方实时"
-      ],
-      "url": "https://dedione.com/store/",
-      "source": "official"
-    },
-    {
-      "id": "of_dedione_004",
+      "id": "of_dedione_005",
       "providerSlug": "dedione",
       "title": "20260616-KC.VPS.CN.1C1G30G-Special-12.99",
       "cpu": 1,
@@ -2786,7 +2811,7 @@
       "source": "official"
     },
     {
-      "id": "of_dedione_005",
+      "id": "of_dedione_006",
       "providerSlug": "dedione",
       "title": "20260616-KC.VPS.CN.2C2G50G-Special-25.99",
       "cpu": 1,
@@ -2802,31 +2827,6 @@
       "cycle": "yearly",
       "perMonth": 2.17,
       "perYear": 25.99,
-      "hasAff": false,
-      "os": "linux",
-      "tags": [
-        "官方实时"
-      ],
-      "url": "https://dedione.com/store/",
-      "source": "official"
-    },
-    {
-      "id": "of_dedione_006",
-      "providerSlug": "dedione",
-      "title": "20250927-KC-Special-12.99",
-      "cpu": 1,
-      "ram": 1,
-      "disk": 20,
-      "diskType": "NVME",
-      "bandwidth": 1000,
-      "traffic": "—",
-      "regions": [
-        "US-EAST"
-      ],
-      "price": 12.99,
-      "cycle": "yearly",
-      "perMonth": 1.08,
-      "perYear": 12.99,
       "hasAff": false,
       "os": "linux",
       "tags": [
