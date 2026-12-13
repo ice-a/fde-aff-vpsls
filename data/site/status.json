@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T10:30:11.727Z",
+  "generatedAt": "2026-12-13T08:28:37.963Z",
   "lastRun": {
-    "startedAt": "2026-12-12T10:30:05.808Z",
-    "finishedAt": "2026-12-12T10:30:09.883Z",
+    "startedAt": "2026-12-13T08:28:33.879Z",
+    "finishedAt": "2026-12-13T08:28:35.974Z",
     "total": 17,
     "up": 17,
     "down": 0,
     "unknown": 0,
-    "durationMs": 4075
+    "durationMs": 2095
   }
 }
