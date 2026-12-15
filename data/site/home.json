@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-14T08:57:46.435Z",
+  "generatedAt": "2026-12-15T14:57:39.565Z",
   "stats": {
     "offerCount": 117,
     "providerCount": 17,
     "regionCount": 5,
-    "updatedAt": "2026-12-14T08:57:44.528Z",
+    "updatedAt": "2026-12-15T14:57:37.579Z",
     "upCount": 17,
     "downCount": 0
   },
@@ -640,26 +640,26 @@
     }
   ],
   "lastRun": {
-    "startedAt": "2026-12-14T08:57:42.651Z",
-    "finishedAt": "2026-12-14T08:57:44.528Z",
+    "startedAt": "2026-12-15T14:57:35.529Z",
+    "finishedAt": "2026-12-15T14:57:37.579Z",
     "total": 17,
     "up": 17,
     "down": 0,
     "unknown": 0,
-    "durationMs": 1877
+    "durationMs": 2050
   },
   "official": {
-    "updatedAt": "2026-12-14T08:57:46.435Z",
+    "updatedAt": "2026-12-15T14:57:39.565Z",
     "slugs": [
       "bandwagon",
-      "ovhcloud",
       "bytevirt",
+      "ovhcloud",
       "dedione"
     ],
     "counts": {
       "bandwagon": 51,
-      "ovhcloud": 4,
       "bytevirt": 7,
+      "ovhcloud": 4,
       "dedione": 9
     },
     "offerCount": 71

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T08:57:46.435Z",
+  "generatedAt": "2026-12-15T14:57:39.565Z",
   "total": 117,
   "offers": [
     {
@@ -2483,106 +2483,6 @@
       "source": "official"
     },
     {
-      "id": "of_ovhcloud_000",
-      "providerSlug": "ovhcloud",
-      "title": "VPS-1",
-      "cpu": 1,
-      "ram": 1,
-      "disk": 20,
-      "diskType": "SSD",
-      "bandwidth": 1000,
-      "traffic": "—",
-      "regions": [
-        "EU"
-      ],
-      "price": 4.54,
-      "cycle": "monthly",
-      "perMonth": 4.54,
-      "perYear": 54.48,
-      "hasAff": false,
-      "os": "linux",
-      "tags": [
-        "官方实时"
-      ],
-      "url": "https://www.ovhcloud.com/en/vps/",
-      "source": "official"
-    },
-    {
-      "id": "of_ovhcloud_001",
-      "providerSlug": "ovhcloud",
-      "title": "VPS-2",
-      "cpu": 1,
-      "ram": 1,
-      "disk": 20,
-      "diskType": "SSD",
-      "bandwidth": 1000,
-      "traffic": "—",
-      "regions": [
-        "EU"
-      ],
-      "price": 8.5,
-      "cycle": "monthly",
-      "perMonth": 8.5,
-      "perYear": 102,
-      "hasAff": false,
-      "os": "linux",
-      "tags": [
-        "官方实时"
-      ],
-      "url": "https://www.ovhcloud.com/en/vps/",
-      "source": "official"
-    },
-    {
-      "id": "of_ovhcloud_002",
-      "providerSlug": "ovhcloud",
-      "title": "VPS-3",
-      "cpu": 1,
-      "ram": 1,
-      "disk": 20,
-      "diskType": "SSD",
-      "bandwidth": 1000,
-      "traffic": "—",
-      "regions": [
-        "EU"
-      ],
-      "price": 12.32,
-      "cycle": "monthly",
-      "perMonth": 12.32,
-      "perYear": 147.84,
-      "hasAff": false,
-      "os": "linux",
-      "tags": [
-        "官方实时"
-      ],
-      "url": "https://www.ovhcloud.com/en/vps/",
-      "source": "official"
-    },
-    {
-      "id": "of_ovhcloud_003",
-      "providerSlug": "ovhcloud",
-      "title": "VPS-4",
-      "cpu": 1,
-      "ram": 1,
-      "disk": 20,
-      "diskType": "SSD",
-      "bandwidth": 1000,
-      "traffic": "—",
-      "regions": [
-        "EU"
-      ],
-      "price": 23.37,
-      "cycle": "monthly",
-      "perMonth": 23.37,
-      "perYear": 280.44,
-      "hasAff": false,
-      "os": "linux",
-      "tags": [
-        "官方实时"
-      ],
-      "url": "https://www.ovhcloud.com/en/vps/",
-      "source": "official"
-    },
-    {
       "id": "of_bytevirt_000",
       "providerSlug": "bytevirt",
       "title": "VPS-512-KVM-CN2 GIA LA",
@@ -2756,6 +2656,106 @@
         "官方实时"
       ],
       "url": "https://bytevirt.com/store/",
+      "source": "official"
+    },
+    {
+      "id": "of_ovhcloud_000",
+      "providerSlug": "ovhcloud",
+      "title": "VPS-1",
+      "cpu": 1,
+      "ram": 1,
+      "disk": 20,
+      "diskType": "SSD",
+      "bandwidth": 1000,
+      "traffic": "—",
+      "regions": [
+        "EU"
+      ],
+      "price": 4.54,
+      "cycle": "monthly",
+      "perMonth": 4.54,
+      "perYear": 54.48,
+      "hasAff": false,
+      "os": "linux",
+      "tags": [
+        "官方实时"
+      ],
+      "url": "https://www.ovhcloud.com/en/vps/",
+      "source": "official"
+    },
+    {
+      "id": "of_ovhcloud_001",
+      "providerSlug": "ovhcloud",
+      "title": "VPS-2",
+      "cpu": 1,
+      "ram": 1,
+      "disk": 20,
+      "diskType": "SSD",
+      "bandwidth": 1000,
+      "traffic": "—",
+      "regions": [
+        "EU"
+      ],
+      "price": 8.5,
+      "cycle": "monthly",
+      "perMonth": 8.5,
+      "perYear": 102,
+      "hasAff": false,
+      "os": "linux",
+      "tags": [
+        "官方实时"
+      ],
+      "url": "https://www.ovhcloud.com/en/vps/",
+      "source": "official"
+    },
+    {
+      "id": "of_ovhcloud_002",
+      "providerSlug": "ovhcloud",
+      "title": "VPS-3",
+      "cpu": 1,
+      "ram": 1,
+      "disk": 20,
+      "diskType": "SSD",
+      "bandwidth": 1000,
+      "traffic": "—",
+      "regions": [
+        "EU"
+      ],
+      "price": 12.32,
+      "cycle": "monthly",
+      "perMonth": 12.32,
+      "perYear": 147.84,
+      "hasAff": false,
+      "os": "linux",
+      "tags": [
+        "官方实时"
+      ],
+      "url": "https://www.ovhcloud.com/en/vps/",
+      "source": "official"
+    },
+    {
+      "id": "of_ovhcloud_003",
+      "providerSlug": "ovhcloud",
+      "title": "VPS-4",
+      "cpu": 1,
+      "ram": 1,
+      "disk": 20,
+      "diskType": "SSD",
+      "bandwidth": 1000,
+      "traffic": "—",
+      "regions": [
+        "EU"
+      ],
+      "price": 23.37,
+      "cycle": "monthly",
+      "perMonth": 23.37,
+      "perYear": 280.44,
+      "hasAff": false,
+      "os": "linux",
+      "tags": [
+        "官方实时"
+      ],
+      "url": "https://www.ovhcloud.com/en/vps/",
       "source": "official"
     },
     {
