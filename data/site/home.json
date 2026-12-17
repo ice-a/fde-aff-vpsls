@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T01:22:49.647Z",
+  "generatedAt": "2026-12-17T23:30:09.912Z",
   "stats": {
-    "offerCount": 117,
+    "offerCount": 113,
     "providerCount": 17,
     "regionCount": 5,
-    "updatedAt": "2026-12-17T01:22:47.397Z",
+    "updatedAt": "2026-12-17T23:30:07.855Z",
     "upCount": 17,
     "downCount": 0
   },
@@ -500,20 +500,6 @@
       ]
     },
     {
-      "slug": "bytevirt",
-      "name": "Bytevirt",
-      "tagline": "小众精品多地区",
-      "availability": "up",
-      "offerCount": 7,
-      "cheapestPerMonth": 5.5,
-      "cheapestPerYear": 66,
-      "hasAff": false,
-      "regions": [
-        "ASIA",
-        "US-WEST"
-      ]
-    },
-    {
       "slug": "contabo",
       "name": "Contabo",
       "tagline": "大硬盘便宜的德国商家",
@@ -612,6 +598,20 @@
       ]
     },
     {
+      "slug": "bytevirt",
+      "name": "Bytevirt",
+      "tagline": "小众精品多地区",
+      "availability": "up",
+      "offerCount": 3,
+      "cheapestPerMonth": 1,
+      "cheapestPerYear": 12,
+      "hasAff": false,
+      "regions": [
+        "ASIA",
+        "US-WEST"
+      ]
+    },
+    {
       "slug": "wapac",
       "name": "WAP.AC",
       "tagline": "台湾机房超低年付",
@@ -640,28 +640,26 @@
     }
   ],
   "lastRun": {
-    "startedAt": "2026-12-17T01:22:44.886Z",
-    "finishedAt": "2026-12-17T01:22:47.397Z",
+    "startedAt": "2026-12-17T23:30:05.858Z",
+    "finishedAt": "2026-12-17T23:30:07.855Z",
     "total": 17,
     "up": 17,
     "down": 0,
     "unknown": 0,
-    "durationMs": 2511
+    "durationMs": 1997
   },
   "official": {
-    "updatedAt": "2026-12-17T01:22:49.647Z",
+    "updatedAt": "2026-12-17T23:30:09.912Z",
     "slugs": [
       "bandwagon",
       "ovhcloud",
-      "dedione",
-      "bytevirt"
+      "dedione"
     ],
     "counts": {
       "bandwagon": 51,
       "ovhcloud": 4,
-      "dedione": 9,
-      "bytevirt": 7
+      "dedione": 9
     },
-    "offerCount": 71
+    "offerCount": 64
   }
 }
