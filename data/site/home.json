@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-20T23:20:17.175Z",
+  "generatedAt": "2026-12-22T02:02:37.830Z",
   "stats": {
     "offerCount": 117,
     "providerCount": 17,
     "regionCount": 5,
-    "updatedAt": "2026-12-20T23:20:15.047Z",
+    "updatedAt": "2026-12-22T02:02:35.354Z",
     "upCount": 17,
     "downCount": 0
   },
@@ -640,16 +640,16 @@
     }
   ],
   "lastRun": {
-    "startedAt": "2026-12-20T23:20:12.991Z",
-    "finishedAt": "2026-12-20T23:20:15.047Z",
+    "startedAt": "2026-12-22T02:02:33.132Z",
+    "finishedAt": "2026-12-22T02:02:35.354Z",
     "total": 17,
     "up": 17,
     "down": 0,
     "unknown": 0,
-    "durationMs": 2056
+    "durationMs": 2222
   },
   "official": {
-    "updatedAt": "2026-12-20T23:20:17.174Z",
+    "updatedAt": "2026-12-22T02:02:37.829Z",
     "slugs": [
       "bandwagon",
       "bytevirt",
