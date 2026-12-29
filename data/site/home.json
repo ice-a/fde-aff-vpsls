@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-27T23:40:06.490Z",
+  "generatedAt": "2026-12-29T02:52:56.477Z",
   "stats": {
-    "offerCount": 113,
+    "offerCount": 107,
     "providerCount": 17,
     "regionCount": 5,
-    "updatedAt": "2026-12-27T23:40:04.315Z",
+    "updatedAt": "2026-12-29T02:52:54.686Z",
     "upCount": 17,
     "downCount": 0
   },
@@ -487,19 +487,6 @@
       ]
     },
     {
-      "slug": "dedione",
-      "name": "DediOne",
-      "tagline": "密苏里大容量 NVMe",
-      "availability": "up",
-      "offerCount": 9,
-      "cheapestPerMonth": 1.08,
-      "cheapestPerYear": 12.99,
-      "hasAff": false,
-      "regions": [
-        "US-EAST"
-      ]
-    },
-    {
       "slug": "contabo",
       "name": "Contabo",
       "tagline": "大硬盘便宜的德国商家",
@@ -625,6 +612,19 @@
       ]
     },
     {
+      "slug": "dedione",
+      "name": "DediOne",
+      "tagline": "密苏里大容量 NVMe",
+      "availability": "up",
+      "offerCount": 3,
+      "cheapestPerMonth": 1.08,
+      "cheapestPerYear": 12.99,
+      "hasAff": false,
+      "regions": [
+        "US-EAST"
+      ]
+    },
+    {
       "slug": "hosthatch",
       "name": "HostHatch",
       "tagline": "欧洲大硬盘便宜货",
@@ -640,26 +640,24 @@
     }
   ],
   "lastRun": {
-    "startedAt": "2026-12-27T23:40:00.753Z",
-    "finishedAt": "2026-12-27T23:40:04.315Z",
+    "startedAt": "2026-12-29T02:52:52.963Z",
+    "finishedAt": "2026-12-29T02:52:54.686Z",
     "total": 17,
     "up": 17,
     "down": 0,
     "unknown": 0,
-    "durationMs": 3562
+    "durationMs": 1723
   },
   "official": {
-    "updatedAt": "2026-12-27T23:40:06.490Z",
+    "updatedAt": "2026-12-29T02:52:56.477Z",
     "slugs": [
       "bandwagon",
-      "ovhcloud",
-      "dedione"
+      "ovhcloud"
     ],
     "counts": {
       "bandwagon": 51,
-      "ovhcloud": 4,
-      "dedione": 9
+      "ovhcloud": 4
     },
-    "offerCount": 64
+    "offerCount": 55
   }
 }
