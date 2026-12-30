@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T02:52:56.477Z",
-  "total": 107,
+  "generatedAt": "2026-12-30T01:17:22.164Z",
+  "total": 113,
   "offers": [
     {
       "id": "of_000",
@@ -1145,84 +1145,6 @@
       "featured": false,
       "source": "seed",
       "perYear": 48,
-      "hasAff": false
-    },
-    {
-      "id": "of_051",
-      "providerSlug": "dedione",
-      "title": "密苏里 NVMe · 年付",
-      "cpu": 1,
-      "ram": 1,
-      "disk": 20,
-      "diskType": "NVMe",
-      "bandwidth": 1000,
-      "traffic": "3TB/月",
-      "regions": [
-        "US-EAST"
-      ],
-      "price": 12.99,
-      "cycle": "yearly",
-      "perMonth": 1.08,
-      "os": "linux",
-      "tags": [
-        "NVMe"
-      ],
-      "url": "https://dedione.com",
-      "featured": false,
-      "source": "seed",
-      "perYear": 12.99,
-      "hasAff": false
-    },
-    {
-      "id": "of_052",
-      "providerSlug": "dedione",
-      "title": "洛杉矶 NVMe · 年付",
-      "cpu": 2,
-      "ram": 4,
-      "disk": 40,
-      "diskType": "NVMe",
-      "bandwidth": 1000,
-      "traffic": "4TB/月",
-      "regions": [
-        "US-WEST"
-      ],
-      "price": 23.88,
-      "cycle": "yearly",
-      "perMonth": 1.99,
-      "os": "linux",
-      "tags": [
-        "NVMe"
-      ],
-      "url": "https://dedione.com",
-      "featured": false,
-      "source": "seed",
-      "perYear": 23.88,
-      "hasAff": false
-    },
-    {
-      "id": "of_053",
-      "providerSlug": "dedione",
-      "title": "密苏里大盘 · 年付",
-      "cpu": 2,
-      "ram": 4,
-      "disk": 200,
-      "diskType": "NVMe",
-      "bandwidth": 1000,
-      "traffic": "6TB/月",
-      "regions": [
-        "US-EAST"
-      ],
-      "price": 39.99,
-      "cycle": "yearly",
-      "perMonth": 3.33,
-      "os": "linux",
-      "tags": [
-        "大硬盘"
-      ],
-      "url": "https://dedione.com",
-      "featured": false,
-      "source": "seed",
-      "perYear": 39.99,
       "hasAff": false
     },
     {
@@ -2736,6 +2658,231 @@
         "官方实时"
       ],
       "url": "https://www.ovhcloud.com/en/vps/",
+      "source": "official"
+    },
+    {
+      "id": "of_dedione_000",
+      "providerSlug": "dedione",
+      "title": "20260606-LAX.VPS.CMIN2.1C1G10G-Special-19.99",
+      "cpu": 1,
+      "ram": 1,
+      "disk": 10,
+      "diskType": "SSD",
+      "bandwidth": 1000,
+      "traffic": "—",
+      "regions": [
+        "US-WEST"
+      ],
+      "price": 19.99,
+      "cycle": "yearly",
+      "perMonth": 1.67,
+      "perYear": 19.99,
+      "hasAff": false,
+      "os": "linux",
+      "tags": [
+        "官方实时"
+      ],
+      "url": "https://dedione.com/store/",
+      "source": "official"
+    },
+    {
+      "id": "of_dedione_001",
+      "providerSlug": "dedione",
+      "title": "20261204-LAX.VPS.CMIN2.1C2G10G-Special-39.99",
+      "cpu": 1,
+      "ram": 2,
+      "disk": 10,
+      "diskType": "SSD",
+      "bandwidth": 1000,
+      "traffic": "—",
+      "regions": [
+        "US-WEST"
+      ],
+      "price": 39.99,
+      "cycle": "yearly",
+      "perMonth": 3.33,
+      "perYear": 39.99,
+      "hasAff": false,
+      "os": "linux",
+      "tags": [
+        "官方实时"
+      ],
+      "url": "https://dedione.com/store/",
+      "source": "official"
+    },
+    {
+      "id": "of_dedione_002",
+      "providerSlug": "dedione",
+      "title": "20260520-LAX.VPS.INTL.1C1G20G-Special-12.99",
+      "cpu": 1,
+      "ram": 1,
+      "disk": 20,
+      "diskType": "SSD",
+      "bandwidth": 1000,
+      "traffic": "—",
+      "regions": [
+        "US-WEST"
+      ],
+      "price": 12.99,
+      "cycle": "yearly",
+      "perMonth": 1.08,
+      "perYear": 12.99,
+      "hasAff": false,
+      "os": "linux",
+      "tags": [
+        "官方实时"
+      ],
+      "url": "https://dedione.com/store/",
+      "source": "official"
+    },
+    {
+      "id": "of_dedione_003",
+      "providerSlug": "dedione",
+      "title": "20260520-LAX.VPS.CN.1C1G20G-Special-12.99",
+      "cpu": 1,
+      "ram": 1,
+      "disk": 20,
+      "diskType": "SSD",
+      "bandwidth": 1000,
+      "traffic": "—",
+      "regions": [
+        "US-WEST"
+      ],
+      "price": 12.99,
+      "cycle": "yearly",
+      "perMonth": 1.08,
+      "perYear": 12.99,
+      "hasAff": false,
+      "os": "linux",
+      "tags": [
+        "官方实时"
+      ],
+      "url": "https://dedione.com/store/",
+      "source": "official"
+    },
+    {
+      "id": "of_dedione_004",
+      "providerSlug": "dedione",
+      "title": "20260520-LAX.VPS.CN.2C2G40G-Special-25.99",
+      "cpu": 1,
+      "ram": 2,
+      "disk": 40,
+      "diskType": "SSD",
+      "bandwidth": 1000,
+      "traffic": "—",
+      "regions": [
+        "US-WEST"
+      ],
+      "price": 25.99,
+      "cycle": "yearly",
+      "perMonth": 2.17,
+      "perYear": 25.99,
+      "hasAff": false,
+      "os": "linux",
+      "tags": [
+        "官方实时"
+      ],
+      "url": "https://dedione.com/store/",
+      "source": "official"
+    },
+    {
+      "id": "of_dedione_005",
+      "providerSlug": "dedione",
+      "title": "20260616-KC.VPS.CN.1C1G30G-Special-12.99",
+      "cpu": 1,
+      "ram": 1,
+      "disk": 30,
+      "diskType": "NVME",
+      "bandwidth": 1000,
+      "traffic": "—",
+      "regions": [
+        "US-EAST"
+      ],
+      "price": 12.99,
+      "cycle": "yearly",
+      "perMonth": 1.08,
+      "perYear": 12.99,
+      "hasAff": false,
+      "os": "linux",
+      "tags": [
+        "官方实时"
+      ],
+      "url": "https://dedione.com/store/",
+      "source": "official"
+    },
+    {
+      "id": "of_dedione_006",
+      "providerSlug": "dedione",
+      "title": "20260616-KC.VPS.CN.2C2G50G-Special-25.99",
+      "cpu": 1,
+      "ram": 2,
+      "disk": 50,
+      "diskType": "NVME",
+      "bandwidth": 1000,
+      "traffic": "—",
+      "regions": [
+        "US-EAST"
+      ],
+      "price": 25.99,
+      "cycle": "yearly",
+      "perMonth": 2.17,
+      "perYear": 25.99,
+      "hasAff": false,
+      "os": "linux",
+      "tags": [
+        "官方实时"
+      ],
+      "url": "https://dedione.com/store/",
+      "source": "official"
+    },
+    {
+      "id": "of_dedione_007",
+      "providerSlug": "dedione",
+      "title": "20250927-KC-Special-20.99",
+      "cpu": 1,
+      "ram": 2,
+      "disk": 40,
+      "diskType": "NVME",
+      "bandwidth": 1000,
+      "traffic": "—",
+      "regions": [
+        "US-EAST"
+      ],
+      "price": 20.99,
+      "cycle": "yearly",
+      "perMonth": 1.75,
+      "perYear": 20.99,
+      "hasAff": false,
+      "os": "linux",
+      "tags": [
+        "官方实时"
+      ],
+      "url": "https://dedione.com/store/",
+      "source": "official"
+    },
+    {
+      "id": "of_dedione_008",
+      "providerSlug": "dedione",
+      "title": "20250927-KC-Special-40.99",
+      "cpu": 1,
+      "ram": 4,
+      "disk": 80,
+      "diskType": "NVME",
+      "bandwidth": 1000,
+      "traffic": "—",
+      "regions": [
+        "US-EAST"
+      ],
+      "price": 40.99,
+      "cycle": "yearly",
+      "perMonth": 3.42,
+      "perYear": 40.99,
+      "hasAff": false,
+      "os": "linux",
+      "tags": [
+        "官方实时"
+      ],
+      "url": "https://dedione.com/store/",
       "source": "official"
     }
   ]
