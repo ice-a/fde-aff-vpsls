@@ -2,97 +2,97 @@
   "providerStatus": {
     "racknerd": {
       "availability": "up",
-      "lastCheckedAt": "2026-12-30T01:17:20.094Z",
+      "lastCheckedAt": "2026-12-31T00:58:45.388Z",
       "failStreak": 0
     },
     "vultr": {
       "availability": "up",
-      "lastCheckedAt": "2026-12-30T01:17:20.094Z",
+      "lastCheckedAt": "2026-12-31T00:58:45.388Z",
       "failStreak": 0
     },
     "digitalocean": {
       "availability": "up",
-      "lastCheckedAt": "2026-12-30T01:17:20.094Z",
+      "lastCheckedAt": "2026-12-31T00:58:45.388Z",
       "failStreak": 0
     },
     "linode": {
       "availability": "up",
-      "lastCheckedAt": "2026-12-30T01:17:20.094Z",
+      "lastCheckedAt": "2026-12-31T00:58:45.388Z",
       "failStreak": 0
     },
     "hetzner": {
       "availability": "up",
-      "lastCheckedAt": "2026-12-30T01:17:20.094Z",
+      "lastCheckedAt": "2026-12-31T00:58:45.388Z",
       "failStreak": 0
     },
     "ovhcloud": {
       "availability": "up",
-      "lastCheckedAt": "2026-12-30T01:17:20.094Z",
+      "lastCheckedAt": "2026-12-31T00:58:45.388Z",
       "failStreak": 0
     },
     "contabo": {
       "availability": "up",
-      "lastCheckedAt": "2026-12-30T01:17:20.094Z",
+      "lastCheckedAt": "2026-12-31T00:58:45.388Z",
       "failStreak": 0
     },
     "bandwagon": {
       "availability": "up",
-      "lastCheckedAt": "2026-12-30T01:17:20.094Z",
+      "lastCheckedAt": "2026-12-31T00:58:45.388Z",
       "failStreak": 0
     },
     "vmiss": {
       "availability": "up",
-      "lastCheckedAt": "2026-12-30T01:17:20.094Z",
-      "failStreak": 0
+      "lastCheckedAt": "2026-12-31T00:58:45.388Z",
+      "failStreak": 1
     },
     "zgovps": {
       "availability": "up",
-      "lastCheckedAt": "2026-12-30T01:17:20.094Z",
+      "lastCheckedAt": "2026-12-31T00:58:45.388Z",
       "failStreak": 0
     },
     "dogyun": {
       "availability": "up",
-      "lastCheckedAt": "2026-12-30T01:17:20.094Z",
+      "lastCheckedAt": "2026-12-31T00:58:45.388Z",
       "failStreak": 0
     },
     "justhost": {
       "availability": "up",
-      "lastCheckedAt": "2026-12-30T01:17:20.094Z",
+      "lastCheckedAt": "2026-12-31T00:58:45.388Z",
       "failStreak": 0
     },
     "colocrossing": {
       "availability": "up",
-      "lastCheckedAt": "2026-12-30T01:17:20.094Z",
+      "lastCheckedAt": "2026-12-31T00:58:45.388Z",
       "failStreak": 0
     },
     "bytevirt": {
       "availability": "up",
-      "lastCheckedAt": "2026-12-30T01:17:20.094Z",
+      "lastCheckedAt": "2026-12-31T00:58:45.388Z",
       "failStreak": 0
     },
     "wapac": {
       "availability": "up",
-      "lastCheckedAt": "2026-12-30T01:17:20.094Z",
+      "lastCheckedAt": "2026-12-31T00:58:45.388Z",
       "failStreak": 0
     },
     "dedione": {
       "availability": "up",
-      "lastCheckedAt": "2026-12-30T01:17:20.094Z",
+      "lastCheckedAt": "2026-12-31T00:58:45.388Z",
       "failStreak": 0
     },
     "hosthatch": {
       "availability": "up",
-      "lastCheckedAt": "2026-12-30T01:17:20.094Z",
+      "lastCheckedAt": "2026-12-31T00:58:45.388Z",
       "failStreak": 0
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-30T01:17:17.976Z",
-    "finishedAt": "2026-12-30T01:17:20.095Z",
+    "startedAt": "2026-12-31T00:58:42.822Z",
+    "finishedAt": "2026-12-31T00:58:45.388Z",
     "total": 17,
     "up": 17,
     "down": 0,
     "unknown": 0,
-    "durationMs": 2119
+    "durationMs": 2566
   }
 }
