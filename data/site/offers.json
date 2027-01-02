@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T01:20:04.119Z",
+  "generatedAt": "2027-01-02T01:09:36.946Z",
   "total": 113,
   "offers": [
     {
@@ -2763,10 +2763,10 @@
     {
       "id": "of_dedione_004",
       "providerSlug": "dedione",
-      "title": "20260520-LAX.VPS.CN.2C2G40G-Special-25.99",
+      "title": "20270101-LAX.VPS.CN.2C2G30G-Special-25.99",
       "cpu": 1,
       "ram": 2,
-      "disk": 40,
+      "disk": 30,
       "diskType": "SSD",
       "bandwidth": 1000,
       "traffic": "—",
